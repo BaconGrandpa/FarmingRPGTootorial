@@ -1,4 +1,4 @@
-
+//comment
 function create_crop_type(growth_stage_duration, cost) {
 	var height = 0;
 	var argNum = argument_count;
