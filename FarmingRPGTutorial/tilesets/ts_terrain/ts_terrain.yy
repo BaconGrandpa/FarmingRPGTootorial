@@ -1,0 +1,46 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_terrain",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"at_grass","closed_edge":false,"name":"at_grass","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[118,55,54,86,23,117,0,85,22,0,119,87,150,149,151,0,],},
+    {"$GMAutoTileSet":"","%Name":"at_dirt","closed_edge":false,"name":"at_dirt","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[112,49,48,80,17,111,0,79,16,0,113,81,144,143,145,0,],},
+    {"$GMAutoTileSet":"","%Name":"at_wetdirt","closed_edge":false,"name":"at_wetdirt","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[115,52,51,83,20,114,0,82,19,0,116,84,147,146,148,0,],},
+    {"$GMAutoTileSet":"","%Name":"at_darkgrass","closed_edge":false,"name":"at_darkgrass","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[871,808,807,839,776,870,0,838,775,0,872,840,903,902,904,0,],},
+    {"$GMAutoTileSet":"","%Name":"at_water","closed_edge":false,"name":"at_water","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[394,331,330,362,299,393,0,361,298,0,395,363,426,425,427,0,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"ts_terrain",
+  "out_columns":32,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_terrain",
+    "path":"sprites/spr_terrain/spr_terrain.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[
+    {"$GMTileAnimation":"","%Name":"anim_chest","frames":[777,809,841,778,],"name":"anim_chest","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
+  ],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":32,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":32,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1024,
+}
