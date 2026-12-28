@@ -1,3 +1,9 @@
+if(instance_exists(obj_player)){
+x = obj_player.x;
+y = obj_player.y;
+image_speed = 0;
+}
+
 #region planting
 if(keyboard_check_pressed(ord("P"))) {planting = !planting }
 

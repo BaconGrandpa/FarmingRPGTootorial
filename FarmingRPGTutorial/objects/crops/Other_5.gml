@@ -1,6 +1,6 @@
 if(room == rm_farm){
 	var inst_num = instance_number(obj_crop);
-	if(inst_num ==0){ds_grid_clear(ds_crops_data, -1);}  //no data
+	if(inst_num == 0){ds_grid_clear(ds_crops_data, 0);}  //no data
 	else {
 		//there are crops, so save their data	
 		ds_grid_resize(ds_crops_data, ds_grid_width(ds_crops_data), inst_num);

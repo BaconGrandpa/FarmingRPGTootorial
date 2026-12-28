@@ -1,4 +1,3 @@
-if(room = save_rm){
 draw_sprite_part(
 	spr_crops, 0, growthStage*frameWidth, cropType*frameHeight,
 	frameWidth, frameHeight, xx, yy
@@ -12,5 +11,4 @@ if(sparkle >= 0) {
 		sparkle = -1;
 		alarm[1] = random_range(4,5)*room_speed;
 	}	
-}
 }

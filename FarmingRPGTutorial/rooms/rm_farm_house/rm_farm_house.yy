@@ -52,7 +52,7 @@
     {"$GMRLayer":"","%Name":"L1","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[
         {"$GMRTileLayer":"","%Name":"L1_Objects","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"L1_Objects","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":14,"SerialiseWidth":24,"TileCompressedData":[
               -20,0,-4,-2147483648,-20,0,-4,-2147483648,-4,0,1,185,-15,0,-4,-2147483648,-4,0,1,217,-5,0,1,382,-9,0,
-              -4,-2147483648,-4,0,7,249,0,379,443,445,380,414,-9,0,-4,-2147483648,-4,0,9,282,0,411,412,413,412,446,
+              -4,-2147483648,-4,0,7,249,0,379,443,445,380,414,-9,0,-4,-2147483648,-4,0,9,638,0,411,412,413,412,446,
               318,314,-7,0,-4,-2147483648,-11,0,-2,346,-7,0,-4,-2147483648,-6,0,2,25,26,-12,0,-4,-2147483648,-5,0,
               3,27,57,58,-5,0,2,563,564,-5,0,-4,-2147483648,-6,0,2,89,90,-5,0,3,595,596,475,-4,0,-4,-2147483648,-15,
               0,1,507,-4,0,-4,-2147483648,-20,0,-4,-2147483648,-20,0,-4,-2147483648,-20,0,-4,-2147483648,

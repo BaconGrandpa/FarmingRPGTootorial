@@ -4,6 +4,7 @@ if(room == rm_farm){
 	
 	//Respawn the crops
 	if(ds_crops_data[# 0, 0] != -1){
+		color = c_green
 		var inst_num = ds_grid_height(ds_crops_data);
 		var slot = 0; repeat(inst_num){
 			//Respawn that instance

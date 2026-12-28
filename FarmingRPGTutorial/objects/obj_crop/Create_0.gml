@@ -1,6 +1,4 @@
 
-save_rm = room;
-
 frameWidth = 32;
 frameHeight = 64;
 

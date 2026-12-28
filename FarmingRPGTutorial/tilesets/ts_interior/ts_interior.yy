@@ -28,8 +28,9 @@
   },
   "tileAnimationFrames":[
     {"$GMTileAnimation":"","%Name":"anim_clock","frames":[181,182,181,183,],"name":"anim_clock","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
+    {"$GMTileAnimation":"","%Name":"flame_01","frames":[638,606,607,606,],"name":"flame_01","resourceType":"GMTileAnimation","resourceVersion":"2.0",},
   ],
-  "tileAnimationSpeed":15.0,
+  "tileAnimationSpeed":4.0,
   "tileHeight":32,
   "tilehsep":0,
   "tilevsep":0,
