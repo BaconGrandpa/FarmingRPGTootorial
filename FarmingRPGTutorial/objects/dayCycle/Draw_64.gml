@@ -1,7 +1,9 @@
-var c = light_color;
-draw_set_alpha(darkness);
-draw_rectangle_color(0,0,guiWidth,guiHeight,c,c,c,c,false);
-draw_set_alpha(1);
+if(draw_daylight){
+	var c = light_color;
+	draw_set_alpha(darkness);
+	draw_rectangle_color(0,0,guiWidth,guiHeight,c,c,c,c,false);
+	draw_set_alpha(1);
+}
 
 var c = c_yellow
 draw_text_colour(10,10, string(seconds),c,c,c,c, 1);

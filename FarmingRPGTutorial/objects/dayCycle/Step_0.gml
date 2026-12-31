@@ -1,3 +1,6 @@
+if(keyboard_check_pressed(ord("T"))){ time_pause = !time_pause; }
+if(time_pause) exit;
+
 //increment time
 seconds += time_increment;
 minutes = seconds/60;
