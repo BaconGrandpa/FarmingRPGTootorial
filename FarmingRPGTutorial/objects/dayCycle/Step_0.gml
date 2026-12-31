@@ -5,6 +5,9 @@ hours = minutes/60;
 
 darkness = hours/24;
 
+guiWidth = display_get_gui_width();
+guiHeight = display_get_gui_height();
+
 //Cycle check
 if(hours >= 24) {
 	seconds = 0;

@@ -14,6 +14,8 @@ spawnY = 0;
 spawnPlayerFacing = -1;
 doTransition = false;
 
+
+
 enum dir {
 	right = 0,
 	up = 90,

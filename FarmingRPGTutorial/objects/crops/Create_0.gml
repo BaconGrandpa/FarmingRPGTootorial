@@ -28,3 +28,5 @@ mx = 0;
 my = 0;
 
 cellSize =32;
+
+alarm[0] = 30;
