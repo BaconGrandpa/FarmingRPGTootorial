@@ -12,5 +12,6 @@
     {"name":"Game","order":3,"path":"objects/Game/Game.yy",},
     {"name":"obj_Transition","order":2,"path":"objects/obj_Transition/obj_Transition.yy",},
     {"name":"par_depthobject","order":3,"path":"objects/par_depthobject/par_depthobject.yy",},
+    {"name":"merge_number","order":1,"path":"scripts/merge_number/merge_number.yy",},
   ],
 }

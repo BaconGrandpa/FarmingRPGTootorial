@@ -62,6 +62,7 @@
     {"id":{"name":"rm_forest","path":"rooms/rm_forest/rm_forest.yy",},},
     {"id":{"name":"create_crop_type","path":"scripts/create_crop_type/create_crop_type.yy",},},
     {"id":{"name":"instance_create_crop","path":"scripts/instance_create_crop/instance_create_crop.yy",},},
+    {"id":{"name":"merge_number","path":"scripts/merge_number/merge_number.yy",},},
     {"id":{"name":"respawn_crop","path":"scripts/respawn_crop/respawn_crop.yy",},},
     {"id":{"name":"spr_base_male_darkskin","path":"sprites/spr_base_male_darkskin/spr_base_male_darkskin.yy",},},
     {"id":{"name":"spr_base_male_lightskin","path":"sprites/spr_base_male_lightskin/spr_base_male_lightskin.yy",},},
