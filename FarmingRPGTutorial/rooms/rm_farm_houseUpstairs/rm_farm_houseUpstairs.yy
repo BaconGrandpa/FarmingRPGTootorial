@@ -14,7 +14,6 @@
     {"name":"inst_5DBABB55","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_36D179C1","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_54104D7D","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
-    {"name":"inst_27DDF3EA","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_223A84EE","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_3FCFB80","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_32CA41B4","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
@@ -22,6 +21,7 @@
     {"name":"inst_3B748525","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_4A67862D","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
     {"name":"inst_51541B82","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
+    {"name":"inst_27DDF3EA","path":"rooms/rm_farm_houseUpstairs/rm_farm_houseUpstairs.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -45,7 +45,7 @@
       ],"layers":[],"name":"Collisions","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_75479AA3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_75479AA3","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":192.0,"y":224.0,},
-        {"$GMRInstance":"v4","%Name":"inst_3B748525","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3B748525","objectId":{"name":"camera","path":"objects/camera/camera.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3B748525","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3B748525","objectId":{"name":"camera","path":"objects/camera/camera.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":96.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRLayer":"","%Name":"L1","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[
         {"$GMRTileLayer":"","%Name":"L1_Objects","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"L1_Objects","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":15,"SerialiseWidth":24,"TileCompressedData":[
@@ -106,7 +106,7 @@
   },
   "sequenceId":null,
   "views":[
-    {"hborder":32,"hport":1260,"hspeed":-1,"hview":420,"inherit":false,"objectId":{"name":"camera","path":"objects/camera/camera.yy",},"vborder":32,"visible":true,"vspeed":-1,"wport":2250,"wview":750,"xport":0,"xview":0,"yport":0,"yview":0,},
+    {"hborder":32,"hport":1260,"hspeed":-1,"hview":420,"inherit":false,"objectId":{"name":"camera","path":"objects/camera/camera.yy",},"vborder":32,"visible":true,"vspeed":-1,"wport":2250,"wview":750,"xport":0,"xview":0,"yport":0,"yview":50,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},

@@ -11,9 +11,12 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Characters",
-    "path":"folders/Objects/Characters.yy",
+    "path":"folders/Objects/Beings/Characters.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"par_depthobject",
+    "path":"objects/par_depthobject/par_depthobject.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -39,5 +42,5 @@
     "name":"spr_collision_mask",
     "path":"sprites/spr_collision_mask/spr_collision_mask.yy",
   },
-  "visible":true,
+  "visible":false,
 }

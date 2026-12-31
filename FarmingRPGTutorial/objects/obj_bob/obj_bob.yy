@@ -9,11 +9,11 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Characters",
-    "path":"folders/Objects/Characters.yy",
+    "path":"folders/Objects/Beings/Characters.yy",
   },
   "parentObjectId":{
-    "name":"obj_parent_NPC",
-    "path":"objects/obj_parent_NPC/obj_parent_NPC.yy",
+    "name":"par_NPC",
+    "path":"objects/par_NPC/par_NPC.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -40,5 +40,5 @@
     "name":"spr_collision_mask",
     "path":"sprites/spr_collision_mask/spr_collision_mask.yy",
   },
-  "visible":true,
+  "visible":false,
 }

@@ -1,4 +1,16 @@
 {
-  "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"Beings","order":1,"path":"folders/Objects/Beings.yy",},
+    {"name":"Characters","order":1,"path":"folders/Objects/Beings/Characters.yy",},
+    {"name":"Crops","order":2,"path":"folders/Objects/Beings/Crops.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"camera","order":1,"path":"objects/camera/camera.yy",},
+    {"name":"crops","order":5,"path":"objects/crops/crops.yy",},
+    {"name":"dayCycle","order":6,"path":"objects/dayCycle/dayCycle.yy",},
+    {"name":"depthSorter","order":4,"path":"objects/depthSorter/depthSorter.yy",},
+    {"name":"Game","order":3,"path":"objects/Game/Game.yy",},
+    {"name":"obj_Transition","order":2,"path":"objects/obj_Transition/obj_Transition.yy",},
+    {"name":"par_depthobject","order":3,"path":"objects/par_depthobject/par_depthobject.yy",},
+  ],
 }

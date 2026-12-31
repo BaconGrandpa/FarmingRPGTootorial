@@ -16,21 +16,19 @@ if(room == rm_farm){
 			);
 			slot += 1;
 		}
-			with(obj_crop){
-			if(growthStage < maxGrowthStage){
-				daysOld += 1;
+		
+		with(obj_crop){
+			//First growth case
+			var firstGrowth = 0;
+			if(daysOld > 0){firstGrowth = 1;}
+			growthStage = firstGrowth + (daysOld div growthStageDuration);
 			
-				//First growth case
-				var firstGrowth = 0;
-				if(daysOld > 0){firstGrowth = 1;}
-			
-				growthStage = firstGrowth + (daysOld div growthStageDuration);
-			} else {
+			if(growthStage >= maxGrowthStage) {
 				growthStage = maxGrowthStage;
 				fullyGrown = true;
 				alarm[1] = 1;
-				}
 			}
+		}
 		
 	}
 }
