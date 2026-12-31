@@ -15,13 +15,13 @@ if(room == rm_farm){
 				var inst = ds_crops_instances[# xx, yy];
 				
 				//if there is an instance in the cell, save its data
-				if(inst != 0){
-					ds_crops_data[# 0, slot] = xx;
-					ds_crops_data[# 1, slot] = yy;
-					ds_crops_data[# 2, slot] = inst.cropType;
-					ds_crops_data[# 3, slot] = inst.daysOld;
-					slot+= 1;
-				}
+				//if(inst != 0){
+					//ds_crops_data[# 0, slot] = xx;
+					//ds_crops_data[# 1, slot] = yy;
+					//ds_crops_data[# 2, slot] = inst.cropType;
+					//ds_crops_data[# 3, slot] = inst.daysOld;
+					//slot+= 1;
+				//}
 				yy += 1;
 			}
 			xx += 1;

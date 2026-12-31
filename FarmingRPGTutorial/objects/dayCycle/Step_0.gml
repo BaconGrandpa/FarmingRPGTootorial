@@ -11,6 +11,7 @@ if(draw_daylight){
 	var darks, colours, pstart, pend;
 	
 
+<<<<<<< HEAD
 	if (hours > phase.sunrise and hours <= phase.daytime) {	//Sunrise
 		darks = [max_darkness, 0.2];
 		colours = [merge_colour(c_black, c_navy, 0.3), c_orange];
@@ -57,6 +58,12 @@ if(draw_daylight){
 }
 
 #region Cycle check
+=======
+guiWidth = display_get_gui_width();
+guiHeight = display_get_gui_height();
+
+//Cycle check
+>>>>>>> 17cb15b8efe385c2454520cdadab0dcd6d1a2902
 if(hours >= 24) {
 	seconds = 0;
 	day += 1;
