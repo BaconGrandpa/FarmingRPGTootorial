@@ -21,8 +21,8 @@ if(room == rm_farm){
 			//First growth case
 			var firstGrowth = 0;
 			if(daysOld > 0){firstGrowth = 1;}
-			growthStage = firstGrowth + (daysOld div growthStageDuration);
 			
+			growthStage = firstGrowth + (daysOld div growthStageDuration);
 			if(growthStage >= maxGrowthStage) {
 				growthStage = maxGrowthStage;
 				fullyGrown = true;
