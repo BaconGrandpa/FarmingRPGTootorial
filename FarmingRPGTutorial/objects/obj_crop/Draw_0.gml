@@ -9,6 +9,6 @@ if(sparkle >= 0) {
 	sparkle += .1;
 	if(sparkle >= sprite_get_number(spr_sparkle)){
 		sparkle = -1;
-		alarm[1] = random_range(4,5)*room_speed;
+		alarm[1] = random_range(4,5)*game_get_speed(gamespeed_fps);
 	}	
 }

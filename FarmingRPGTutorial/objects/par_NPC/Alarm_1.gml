@@ -13,4 +13,4 @@ if(idle == false) {
 	}
 }
 
-alarm[1] = random_range(2.5, 4)*room_speed;
+alarm[1] = random_range(2.5, 4)*game_get_speed(gamespeed_fps);
